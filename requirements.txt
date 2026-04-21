@@ -1,0 +1,8 @@
+torch>=2.0
+torch-geometric>=2.4
+numpy>=1.22
+scikit-learn>=1.2
+python-dotenv>=1.0
+transformers>=4.36
+accelerate>=0.26.0
+openai>=1.0
